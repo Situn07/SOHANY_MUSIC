@@ -1,0 +1,81 @@
+
+[
+  {
+    "id": "sohanymusic",
+    "title": "Sohany Music",
+    "image": "src/images/Sohany Music.png",
+    "latest_song_link": "https://youtu.be/tLEuB8NmFX0?si=vBxoOPGkwDQddJvB&autoplay=1&muted=1",
+    "stats": {
+      "videos": 120,
+      "subscribers": 5000,
+      "views": 200000
+    }
+  },
+  {
+    "id": "amaodiagita",
+    "title": "Ama Odia Gita",
+    "image": "src/images/Ama Odia Gita (1).png",
+    "latest_song_link": "https://youtu.be/8DupdXnkqnE?autoplay=1&muted=1",
+    "stats": {
+      "videos": 80,
+      "subscribers": 3500,
+      "views": 150000
+    }
+  },
+  {
+    "id": "sohanybhakti",
+    "title": "Sohany Bhakti",
+    "image": "src/images/Sohany Music Bhakti (1).png",
+    "latest_song_link": "https://youtu.be/WOLD6ymYHog?si=akiTIU4arlz4l2l9&autoplay=1&muted=1",
+    "stats": {
+      "videos": 95,
+      "subscribers": 4200,
+      "views": 175000
+    }
+  },
+  {
+    "id": "sohanysambalpuri",
+    "title": "Sohany Sambalpuri",
+    "image": "src/images/SAMBALPURI PNG (1).png",
+    "latest_song_link": "https://youtu.be/tfScPEo6PB0?autoplay=1&muted=1",
+    "stats": {
+      "videos": 60,
+      "subscribers": 2800,
+      "views": 100000
+    }
+  },
+  {
+    "id": "sohanysambalpuri",
+    "title": "Sohany Sambalpuri",
+    "image": "src/images/SAMBALPURI PNG (1).png",
+    "latest_song_link": "https://youtu.be/tfScPEo6PB0?autoplay=1&muted=1",
+    "stats": {
+      "videos": 60,
+      "subscribers": 2800,
+      "views": 100000
+    }
+  },
+  {
+    "id": "sohanysambalpuri",
+    "title": "Sohany Sambalpuri",
+    "image": "src/images/SAMBALPURI PNG (1).png",
+    "latest_song_link": "https://youtu.be/tfScPEo6PB0?autoplay=1&muted=1",
+    "stats": {
+      "videos": 60,
+      "subscribers": 2800,
+      "views": 100000
+    }
+  },
+  
+  {
+    "id": "sohanyodia",
+    "title": "Sohany Sambalpuri",
+    "image": "src/images/SAMBALPURI PNG (1).png",
+    "latest_song_link": "https://youtu.be/tfScPEo6PB0?autoplay=1&muted=1",
+    "stats": {
+      "videos": 60,
+      "subscribers": 2800,
+      "views": 100000
+    }
+  }
+]
